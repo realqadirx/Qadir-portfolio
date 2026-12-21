@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Developer code favicon">
+  <rect width="64" height="64" rx="16" fill="#020617"/>
+  <path d="M25 21L14 32L25 43" fill="none" stroke="#22D3EE" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 21L50 32L39 43" fill="none" stroke="#22D3EE" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="3.8" fill="#22D3EE"/>
+</svg>
