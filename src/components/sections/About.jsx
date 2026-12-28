@@ -22,7 +22,7 @@ const aboutTimeline = [
   {
     Icon: UserRound,
     title: "4 Months Professional Experience",
-    text: "3 months internship as a Full Stack Developer + 1 months internship as a Web Developer and Going on!.",
+    text: "3 months as a Full Stack Developer Intern, now working as a Web Developer Intern.",
   },
 ];
 const statIcons = [CalendarDays, FolderCheck, Code2, Atom];
@@ -50,58 +50,51 @@ const About = () => {
       </SectionHeading>
 
       <motion.div
-        className="grid grid-cols-1 items-start gap-8 sm:gap-14 lg:grid-cols-[1fr_1fr] lg:gap-16"
+        className="grid grid-cols-1 items-start gap-8 sm:gap-14 lg:grid-cols-2 lg:items-stretch lg:gap-12"
         variants={staggerChildren}
         initial="hidden"
         whileInView="visible"
         viewport={viewportOnce}
       >
-        <motion.div className={`premium-hover-lift overflow-hidden rounded-[1.25rem] md:rounded-[2rem] ${glassCard}`} variants={rightReveal}>
-          <div className="relative">
+        <motion.div className={`premium-hover-lift flex flex-col overflow-hidden rounded-[1.25rem] md:rounded-[2rem] ${glassCard}`} variants={rightReveal}>
+          <div className="relative lg:min-h-[400px] lg:flex-1">
           {!isImageLoaded && <Skeleton className="absolute inset-0 rounded-none" />}
           <img
-            className={`block aspect-[4/3] w-full object-cover object-[50%_35%] transition-opacity duration-500 md:aspect-[5/4] ${isImageLoaded ? "opacity-100" : "opacity-0"}`}
+            className={`block aspect-[4/3] w-full object-cover object-[50%_35%] transition-opacity duration-500 md:aspect-[5/4] lg:absolute lg:inset-0 lg:aspect-auto lg:h-full ${isImageLoaded ? "opacity-100" : "opacity-0"}`}
             src="/images/Qadir.jpg"
-            alt="Qadir raza working at her desk"
+            alt="Portrait of Qadir Raza"
             onLoad={() => setIsImageLoaded(true)}
           />
           </div>
 
-         <motion.div className="grid grid-cols-2 gap-0 border-t border-white/10 bg-black/25 sm:grid-cols-4" variants={staggerChildren}>
-  {stats.map(([value, label], index) => {
-    const Icon = statIcons[index];
+          <motion.div className="grid grid-cols-2 gap-px border-t border-white/10 bg-white/10 sm:grid-cols-4" variants={staggerChildren}>
+            {stats.map(([value, label], index) => {
+              const Icon = statIcons[index];
 
-    return (
-      <motion.div
-        key={label}
-        className=""
-        variants={cardReveal}
-      >
-        <Icon className="mx-auto mb-2 h-5 w-5 text-cyan-300 sm:mb-4 sm:h-6 sm:w-6" />
-
-        <strong className="block text-[28px] font-extrabold leading-none text-white sm:text-xl">
-          {value}
-        </strong>
-
-        <span className="mt-1.5 block text-sm leading-snug text-white/60 sm:mt-2.5 sm:text-xs">
-          {label}
-        </span>
-      </motion.div>
-    );
-  })}
-</motion.div>
+              return (
+                <motion.div
+                  key={label}
+                  className="flex min-w-0 flex-col items-center bg-[#0a0e18] px-2 py-5 text-center sm:py-6"
+                  variants={cardReveal}
+                >
+                  <Icon className="mb-3 h-5 w-5 text-cyan-300 sm:h-6 sm:w-6" />
+                  <strong className="block text-xl font-extrabold leading-none text-white">{value}</strong>
+                  <span className="mt-2 block text-xs leading-snug text-white/60">{label}</span>
+                </motion.div>
+              );
+            })}
+          </motion.div>
         </motion.div>
 
-        <motion.div className="flex w-full min-w-0 flex-col gap-5 sm:gap-8 lg:-ml-4 xl:-ml-6" variants={leftReveal}>
+        <motion.div className="flex w-full min-w-0 flex-col gap-5 sm:gap-6" variants={leftReveal}>
           <p className="m-0 max-w-2xl text-[15px] leading-7 text-white/70">
-            I&apos;m Qadir raza, a frontend developer who loves transforming complex
-            problems into intuitive, elegant interfaces. My journey blends a strong
-            computer science foundation with hands-on product development, shipping
-            real features used by real people.
+            I&apos;m A Full Stack Developer focused on building modern, responsive, and user-friendly web applications.
+
+I'm Qadir Raza, a BCA graduate and Web Developer Intern at Heptley Webworks. I specialize in the MERN stack and work with React.js, Next.js, Node.js, Express.js, and MongoDB. I enjoy transforming complex problems into clean, intuitive interfaces and building scalable web experiences.
           </p>
 
-          <p className="m-0 max-w-2xl text-[15px] italic leading-7 text-cyan-200/85 sm:-mt-6">
-            &quot;Focused on building fast, accessible and user-friendly experiences.&quot;
+          <p className="m-0 max-w-2xl border-l-2 border-cyan-300/50 pl-4 text-[15px] italic leading-7 text-cyan-200/85">
+            &quot;Passionate about creating modern digital experiences through clean code and thoughtful design.&quot;
           </p>
 
           <motion.div className="relative grid w-full min-w-0 gap-3 pl-5 before:absolute before:left-1 before:top-[50%] before:-translate-y-1/2 before:h-[calc(100%-120px)] before:w-px before:bg-white/15 sm:pl-7 sm:before:left-[6px]" variants={staggerChildren}>

@@ -13,9 +13,9 @@ import { sectionClass } from "../ui/styles";
 const experiences = [
   {
     Icon: Briefcase,
-    title: "Frontend Developer",
-    company: "Anslation",
-    duration: "15 Mar 2026 – Present",
+    title: "Web Developer Intern",
+    company: "HEPTLEY WEBWORKS (OPC) PRIVATE LIMITED",
+    duration: "Nov 2026 – Present",
     note: "Full-time role till date",
     status: "Current",
     accent: "cyan",
@@ -23,10 +23,10 @@ const experiences = [
   },
   {
     Icon: GraduationCap,
-    title: "Frontend Developer Intern",
-    company: "Anslation",
-    duration: "Sep 2025 – Mar 2026",
-    note: "6 months internship",
+    title: "Full Stack Developer Intern",
+    company: "Appoint Distributors (Bizzpride India Pvt. Ltd.)",
+    duration: "Aug 2025 – Oct 2026",
+    note: "3 months internship",
     accent: "purple",
     tools: internshipExperienceTools,
   },

@@ -8,9 +8,9 @@ import Skeleton from "../ui/Skeleton";
 import { sectionClass } from "../ui/styles";
 
 const educationMeta = {
-  "Delta Full Stack Web Development": {
+  "DSA with Java (Alpha)": {
     Icon: Code2,
-    year: "2026",
+    year: "2025 – 2026",
     status: "Completed",
     accent: "from-cyan-300/20 to-blue-500/10",
     border: "border-cyan-300/12 hover:border-cyan-300/30",
@@ -37,7 +37,7 @@ const educationMeta = {
 const educationByTitle = Object.fromEntries(education.map((item) => [item[0], item]));
 
 const orderedEducation = [
-  educationByTitle["Delta Full Stack Web Development"],
+  educationByTitle["DSA with Java (Alpha)"],
   educationByTitle["BCA — Bachelor of Computer Applications"],
   educationByTitle["Class XII"],
 ].filter(Boolean);
@@ -53,10 +53,10 @@ const chipClass =
   "inline-flex w-auto max-w-full items-center rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-xs font-semibold text-white/70 max-[360px]:px-2 max-[360px]:text-[11px]";
 
 const deltaSkills = [
-  "HTML5, CSS3, JavaScript",
-  "React.js & Next.js",
-  "Node.js & Express.js",
-  "MongoDB & REST APIs",
+  "Java",
+  "Data Structures",
+  "Algorithms",
+  "Problem Solving",
 ];
 
 const DeltaFeatureCard = ({ item }) => {
@@ -80,8 +80,8 @@ const DeltaFeatureCard = ({ item }) => {
           {!isImageLoaded && <Skeleton className="absolute inset-0 z-10 rounded-[22px]" />}
           <img
             className={`h-full w-full object-cover transition-opacity duration-500 ${isImageLoaded ? "opacity-100" : "opacity-0"}`}
-            src="/images/certificate/delta.jpeg"
-            alt="Delta Full Stack Web Development certificate"
+            src="/images/certificate/sigma-DSA.jpg"
+            alt="DSA with Java (Alpha) certificate"
             onLoad={() => setIsImageLoaded(true)}
           />
           <div
@@ -247,8 +247,8 @@ const CompactDeltaCard = ({ item }) => {
           {!isImageLoaded && <Skeleton className="absolute inset-0 z-10 rounded-2xl" />}
           <img
             className={`h-auto w-full max-w-full object-cover transition-opacity duration-500 ${isImageLoaded ? "opacity-100" : "opacity-0"}`}
-            src="/images/certificate/delta.jpeg"
-            alt="Delta Full Stack Web Development certificate"
+            src="/images/certificate/sigma-DSA.jpg"
+            alt="DSA with Java (Alpha) certificate"
             onLoad={() => setIsImageLoaded(true)}
           />
         </div>
