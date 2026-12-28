@@ -1,9 +1,9 @@
 import { Code2, ExternalLink, Mail } from "lucide-react";
 
 const footerLinks = [
-  ["GitHub", "https://github.com/Priya-2005-Sharma", Code2],
-  ["LinkedIn", "https://linkedin.com/in/priyasharma01", ExternalLink],
-  ["Email", "mailto:priyasharma00978@gmail.com", Mail],
+  ["GitHub", "https://github.com/realqadirx", Code2],
+  ["LinkedIn", "https://www.linkedin.com/in/qadir-raza-b591092a8/", ExternalLink],
+  ["Email", "mailto:realqadirx@gmail.com", Mail],
 ];
 
 // Site footer with quick social/contact actions.
@@ -11,7 +11,7 @@ const Footer = () => {
   return (
     <footer className="relative mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-6 border-t border-white/10 px-6 py-9 text-center before:absolute before:inset-x-1/2 before:top-0 before:h-px before:w-screen before:-translate-x-1/2 before:bg-gradient-to-r before:from-transparent before:via-cyan-300/40 before:to-transparent sm:flex-row sm:text-left">
       <a className="font-mono text-sm font-bold tracking-[3px] text-white no-underline" href="#top">
-        PRIYA<span className="text-cyan-300">.</span>SHARMA
+        QADIR<span className="text-cyan-300">.</span>RAZA
       </a>
       <div className="flex gap-2.5">
         {footerLinks.map(([label, href, Icon]) => (
@@ -27,7 +27,7 @@ const Footer = () => {
           </a>
         ))}
       </div>
-      <p className="m-0 text-sm text-white/50">© 2026 Priya Sharma. Built with React.</p>
+      <p className="m-0 text-sm text-white/50">© 2026 Qadir raza. Built with React.</p>
     </footer>
   );
 };

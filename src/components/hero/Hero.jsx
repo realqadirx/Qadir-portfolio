@@ -34,7 +34,7 @@ const workspaceSkills = [
 ];
 
 const workspaceStats = [
-  { value: "9+", label: "Months Experience", Icon: Code2 },
+  { value: "4+", label: "Months Experience", Icon: Code2 },
   { value: "6+", label: "Projects Completed", Icon: Rocket },
   { value: "100%", label: "Client Satisfaction", Icon: Star },
   { value: "Perf.", label: "Optimized", Icon: Zap },
@@ -236,10 +236,10 @@ const Hero = () => {
           </p>
 
           <h1 className="hero-seq-left hero-delay-3 m-0 text-[clamp(48px,15vw,72px)] font-black leading-[0.95] tracking-normal text-white drop-shadow-[0_18px_44px_rgba(0,0,0,0.35)] max-[360px]:text-[44px] sm:text-[clamp(58px,10vw,78px)] md:text-[clamp(64px,10vw,92px)] lg:text-[clamp(48px,5.7vw,84px)]">
-            <span>PRIYA</span>
+            <span>QADIR</span>
             <br />
             <span className="bg-gradient-to-r from-cyan-200 via-cyan-400 to-blue-500 bg-clip-text text-transparent drop-shadow(0 0 25px rgba(34,211,238,.18))">
-              SHARMA
+              RAZA
             </span>
           </h1>
 
@@ -297,7 +297,7 @@ const Hero = () => {
             </a>
             <a
               className={`hero-seq-up hero-delay-7 ${buttonBase} border border-white/15 bg-white/[0.04] text-white/86 backdrop-blur-md hover:-translate-y-1 hover:scale-[1.02] hover:border-cyan-300/50 hover:bg-white/10 hover:text-cyan-200`}
-              href="/resume/Priya_Sharma_.pdf"
+              href="/resume/Qadir_Raza_Resume"
               download
             >
               <Download className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
@@ -316,7 +316,7 @@ const Hero = () => {
           <div className="hero-seq-up hero-delay-8 flex items-center justify-center gap-3 lg:justify-start" aria-label="Social profile links">
             <a
               className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-white/78 shadow-lg shadow-black/20 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-cyan-300/10 hover:text-cyan-200"
-              href="https://github.com/Priya-2005-Sharma"
+              href="https://github.com/realqadirx"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -325,7 +325,7 @@ const Hero = () => {
             </a>
             <a
               className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-white/78 shadow-lg shadow-black/20 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-cyan-300/10 hover:text-cyan-200"
-              href="https://linkedin.com/in/priyasharma01"
+              href="https://www.linkedin.com/in/qadir-raza-b591092a8/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -334,7 +334,7 @@ const Hero = () => {
             </a>
             <a
               className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-white/78 shadow-lg shadow-black/20 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:bg-cyan-300/10 hover:text-cyan-200"
-              href="mailto:priyasharma00978@gmail.com"
+              href="mailto:realqadirx@gmail.com"
               aria-label="Email"
             >
               <Mail size={20} />

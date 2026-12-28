@@ -47,7 +47,7 @@ const Navbar = () => {
           >
 
             <span className="text-[15px] font-semibold tracking-normal text-white transition-colors duration-300 group-hover:text-cyan-300 min-[360px]:text-lg md:text-2xl lg:text-sm lg:tracking-wide">
-              Priya Sharma
+              Qadir raza
             </span>
           </a>
 

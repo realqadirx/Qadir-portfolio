@@ -5,9 +5,9 @@ import { cardReveal, staggerChildren, viewportOnce } from "../../utils/motion";
 import { sectionClass } from "../ui/styles";
 
 const contactHref = {
-  Email: "mailto:priyasharma00978@gmail.com",
-  GitHub: "https://github.com/Priya-2005-Sharma",
-  LinkedIn: "https://linkedin.com/in/priyasharma01",
+  Email: "mailto:realqadirx@gmail.com",
+  GitHub: "https://github.com/realqadirx",
+  LinkedIn: "https://www.linkedin.com/in/qadir-raza-b591092a8/",
 };
 
 const contactIcons = {
@@ -108,7 +108,7 @@ const Contact = () => {
 
       <motion.a
         className="mt-6 inline-flex h-14 w-full max-w-full items-center justify-center gap-2 rounded-xl border border-cyan-300 bg-transparent px-6 text-base font-bold text-cyan-300 no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] transition duration-300 hover:scale-[1.02] hover:bg-cyan-300 hover:text-[#061016] md:hidden"
-        href="mailto:priyasharma00978@gmail.com"
+        href="mailto:realqadirx@gmail.com"
         variants={cardReveal}
       >
         <Send size={18} />
@@ -170,7 +170,7 @@ const Contact = () => {
 
           <motion.a
             className="inline-flex h-14 w-full items-center justify-center gap-2 rounded-xl border border-cyan-300 bg-transparent px-6 text-base font-bold text-cyan-300 no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] transition duration-300 hover:scale-[1.02] hover:bg-cyan-300 hover:text-[#061016]"
-            href="mailto:priyasharma00978@gmail.com"
+            href="mailto:realqadirx@gmail.com"
             variants={cardReveal}
           >
             <Send size={18} />
@@ -212,12 +212,12 @@ const Contact = () => {
       </motion.div>
 
       <motion.p className="mx-auto mt-12 hidden max-w-xl text-lg leading-relaxed text-white/62 lg:block" variants={cardReveal}>
-        Available for <span className="text-cyan-300">Frontend Development</span>,<br className="hidden sm:block" /> Freelance Projects &amp; Collaboration.
+        Available for <span className="text-cyan-300">SOFTWARE DEVELOPER</span>,<br className="hidden sm:block" /> Freelance Projects &amp; Collaboration.
       </motion.p>
 
       <motion.a
         className="mt-7 hidden min-h-14 min-w-64 items-center justify-center gap-3 rounded-xl border border-cyan-300 bg-transparent px-8 text-lg font-bold text-cyan-300 no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] transition duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:bg-cyan-300 hover:text-[#061016] hover:shadow-[0_24px_64px_rgba(34,211,238,0.22)] lg:inline-flex"
-        href="mailto:priyasharma00978@gmail.com"
+        href="mailto:realqadirx@gmail.com"
         variants={cardReveal}
       >
         <Send size={20} />

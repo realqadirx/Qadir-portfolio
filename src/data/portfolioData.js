@@ -17,13 +17,13 @@ import weatherImage from "../assets/projects/weather-app.png";
 
 // Centralized portfolio content keeps section components focused on rendering only.
 export const aboutMilestones = [
-  [Briefcase, "Frontend Developer at Anslation", "Building production interfaces with React & Next.js."],
-  [GraduationCap, "BCA Graduate", "Bachelor of Computer Applications, JB Knowledge Park."],
+  [Briefcase, "Web Developer at Heptley", "Building production interfaces with React & Next.js."],
+  [GraduationCap, "BCA Graduate", "Bachelor of Computer Applications, Maharshi Dayanand University - Rohtak."],
   [Award, "Certificate of Recognition", "Recognized for outstanding contribution during internship."],
 ];
 
 export const stats = [
-  ["9+", "Months Experience"],
+  ["4+", "Months Experience"],
   ["3+", "Major Projects"],
   ["Frontend", "Developer"],
   ["MERN", "Stack"],
@@ -83,7 +83,7 @@ export const projects = [
     title: "Wanderlust Travel Listing Platform",
     image: wanderlustImage,
     liveUrl: "https://wanderlust-project-r524.onrender.com",
-  githubUrl: "https://github.com/Priya-2005-Sharma/Wanderlust",
+  githubUrl: "https://github.com/realqadirx/Wanderlust",
     description: "A full-stack travel listing platform where users browse, list, and review stays.",
     tags: ["Node.js", "Express.js", "MongoDB", "EJS", "Bootstrap"],
   },
@@ -91,14 +91,14 @@ export const projects = [
     title: "Next.js School Management System",
     image: schoolImage,
     liveUrl: "https://nextjs-schools.onrender.com",
-  githubUrl: "https://github.com/Priya-2005-Sharma/nextjs-schools",
+  githubUrl: "https://github.com/realqadirx/nextjs-schools",
     description: "A role-based dashboard to manage students, classes, attendance and schedules.",
     tags: ["Next.js", "React", "MySQL", "Tailwind CSS"],
   },
   {
     title: "Weather App",
     image: weatherImage,
-     githubUrl: "https://github.com/Priya-2005-Sharma/weather",
+     githubUrl: "https://github.com/realqadirx/weather",
     description: "A responsive weather app with live forecasts and a clean, glanceable UI.",
     tags: ["React", "JavaScript", "REST API", "CSS3"],
   },
@@ -118,9 +118,9 @@ export const achievements = [
 ];
 
 export const contactLinks = [
-  [Mail, "Email", "priyasharma00978@gmail.com"],
-  [ExternalLink, "GitHub", "https://github.com/Priya-2005-Sharma"],
-  [ExternalLink, "LinkedIn", "https://linkedin.com/in/priyasharma01"],
+  [Mail, "Email", "realqadirx@gmail.com"],
+  [ExternalLink, "GitHub", "https://github.com/realqadirx"],
+  [ExternalLink, "LinkedIn", "https://www.linkedin.com/in/qadir-raza-b591092a8/"],
 ];
 
 export { aboutImage };

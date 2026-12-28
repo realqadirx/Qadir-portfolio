@@ -11,18 +11,18 @@ import { glassCard, sectionClass } from "../ui/styles";
 const aboutTimeline = [
   {
     Icon: Briefcase,
-    title: "Frontend Developer at Anslation",
+    title: "Web Developer at Heptley",
     text: "Building production-ready web interfaces with React & Next.js.",
   },
   {
     Icon: GraduationCap,
     title: "BCA Graduate",
-    text: "Bachelor of Computer Applications, JB Knowledge Park.",
+    text: "Bachelor of Computer Applications, Maharshi Dayanand University - Rohtak.",
   },
   {
     Icon: UserRound,
-    title: "9 Months Professional Experience",
-    text: "6 months internship + 3 months full-time working on real products.",
+    title: "4 Months Professional Experience",
+    text: "3 months internship as a Full Stack Developer + 1 months internship as a Web Developer and Going on!.",
   },
 ];
 const statIcons = [CalendarDays, FolderCheck, Code2, Atom];
@@ -61,8 +61,8 @@ const About = () => {
           {!isImageLoaded && <Skeleton className="absolute inset-0 rounded-none" />}
           <img
             className={`block aspect-[4/3] w-full object-cover object-[50%_35%] transition-opacity duration-500 md:aspect-[5/4] ${isImageLoaded ? "opacity-100" : "opacity-0"}`}
-            src="/images/priya.png"
-            alt="Priya Sharma working at her desk"
+            src="/images/Qadir.jpg"
+            alt="Qadir raza working at her desk"
             onLoad={() => setIsImageLoaded(true)}
           />
           </div>
@@ -74,7 +74,7 @@ const About = () => {
     return (
       <motion.div
         key={label}
-        className="border-white/10 p-4 text-center sm:border-r last:border-r-0"
+        className=""
         variants={cardReveal}
       >
         <Icon className="mx-auto mb-2 h-5 w-5 text-cyan-300 sm:mb-4 sm:h-6 sm:w-6" />
@@ -94,7 +94,7 @@ const About = () => {
 
         <motion.div className="flex w-full min-w-0 flex-col gap-5 sm:gap-8 lg:-ml-4 xl:-ml-6" variants={leftReveal}>
           <p className="m-0 max-w-2xl text-[15px] leading-7 text-white/70">
-            I&apos;m Priya Sharma, a frontend developer who loves transforming complex
+            I&apos;m Qadir raza, a frontend developer who loves transforming complex
             problems into intuitive, elegant interfaces. My journey blends a strong
             computer science foundation with hands-on product development, shipping
             real features used by real people.
