@@ -250,7 +250,7 @@ const Hero = () => {
             />
             <div>
               <p className="m-0 mb-1 hidden text-lg font-medium text-white/68 md:block">
-                Frontend Developer
+                Software Engineer
               </p>
               <span className="font-sans text-[clamp(25px,7vw,32px)] font-semibold text-white md:hidden">
                 Full Stack Developer
@@ -297,7 +297,7 @@ const Hero = () => {
             </a>
             <a
               className={`hero-seq-up hero-delay-7 ${buttonBase} border border-white/15 bg-white/[0.04] text-white/86 backdrop-blur-md hover:-translate-y-1 hover:scale-[1.02] hover:border-cyan-300/50 hover:bg-white/10 hover:text-cyan-200`}
-              href="/resume/Qadir_Raza_Resume"
+              href="/resume/Qadir_Raza_Resume.pdf"
               download
             >
               <Download className="h-4 w-4 sm:h-[18px] sm:w-[18px]" />
